@@ -13,11 +13,6 @@
 <a href="https://nwaleed786.github.io/Waleed-Portfolio/">
   <img src="https://img.shields.io/badge/🌐_VOIR_MON_PORTFOLIO-7C3AED?style=for-the-badge" alt="Voir mon portfolio"/>
 </a>
-&nbsp;
-<a href="https://nwt-studio.com/fr/">
-  <img src="https://nwt-studio.com/favicon.svg" width="28" height="28" alt="Logo NWT"/>
-  <strong>Découvrir mon application NWT</strong>
-</a>
 
 </div>
 
