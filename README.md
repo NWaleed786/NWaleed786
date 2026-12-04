@@ -13,6 +13,9 @@
 <a href="https://nwaleed786.github.io/Waleed-Portfolio/">
   <img src="https://img.shields.io/badge/🌐_VOIR_MON_PORTFOLIO-7C3AED?style=for-the-badge" alt="Voir mon portfolio"/>
 </a>
+<a href="https://nwt-studio.com/fr/">
+  <img src="https://img.shields.io/badge/D%C3%A9couvrir_mon_appli_NWT-7C3AED?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ijg4IDg4IDMzNiAzMzYiPjxyZWN0IHg9Ijg4IiB5PSI4OCIgd2lkdGg9IjMzNiIgaGVpZ2h0PSIzMzYiIHJ4PSI2NCIgZmlsbD0iIzAyMDMwRCIvPjxyZWN0IHg9IjE1MiIgeT0iMTUyIiB3aWR0aD0iNDgiIGhlaWdodD0iMjA4IiBmaWxsPSIjZWVmMGZmIi8%2BPHJlY3QgeD0iMzEyIiB5PSIxNTIiIHdpZHRoPSI0OCIgaGVpZ2h0PSIyMDgiIGZpbGw9IiNlZWYwZmYiLz48cGF0aCBkPSJNMjA1IDE1MkgyNTdMMzA2IDM2MEgyNTRaIiBmaWxsPSIjYTA4Y2ZmIi8%2BPC9zdmc%2BCg%3D%3D" alt="Découvrir mon appli NWT"/>
+</a>
 
 </div>
 
