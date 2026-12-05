@@ -44,23 +44,18 @@
   <img src="https://skillicons.dev/icons?i=php" width="48" height="48" title="PHP" alt="PHP"/>&nbsp;
   <img src="https://skillicons.dev/icons?i=js" width="48" height="48" title="JavaScript" alt="JavaScript"/>&nbsp;
   <img src="https://skillicons.dev/icons?i=spring" width="48" height="48" title="Spring Boot" alt="Spring Boot"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/springsecurity/6DB33F" width="48" height="48" title="Spring Security" alt="Spring Security"/>&nbsp;
-  <img src="https://skillicons.dev/icons?i=hibernate" width="48" height="48" title="JPA / Hibernate" alt="JPA / Hibernate"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/thymeleaf/005F0F" width="48" height="48" title="Thymeleaf" alt="Thymeleaf"/>&nbsp;
-  <img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" title="Bootstrap" alt="Bootstrap"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/pelican/14A0C0" width="48" height="48" title="Pelican" alt="Pelican"/>
+  <img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" title="Bootstrap" alt="Bootstrap"/>
 </p>
 
 ### ⚙️ Environnement & Outils
 
 <p>
   <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" title="Visual Studio Code" alt="Visual Studio Code"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/xampp/FB7A24" width="48" height="48" title="XAMPP" alt="XAMPP"/>&nbsp;
-  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" title="Git" alt="Git"/>&nbsp;
-  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" title="GitHub" alt="GitHub"/>&nbsp;
   <img src="https://skillicons.dev/icons?i=idea" width="48" height="48" title="IntelliJ IDEA" alt="IntelliJ IDEA"/>&nbsp;
   <img src="https://skillicons.dev/icons?i=gradle" width="48" height="48" title="Gradle" alt="Gradle"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/githubpages/222222" width="48" height="48" title="GitHub Pages" alt="GitHub Pages"/>
+  <img src="https://cdn.simpleicons.org/xampp/FB7A24" width="48" height="48" title="XAMPP" alt="XAMPP"/>&nbsp;
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" title="Git" alt="Git"/>&nbsp;
+  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" title="GitHub" alt="GitHub"/>
 </p>
 
 ### 🖥️ Systèmes
@@ -74,7 +69,7 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" title="MySQL" alt="MySQL"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/mariadb/003545" width="48" height="48" title="MariaDB" alt="MariaDB"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/mariadb/C0765A" width="48" height="48" title="MariaDB" alt="MariaDB"/>&nbsp;
   <img src="https://cdn.simpleicons.org/phpmyadmin/6C78AF" width="48" height="48" title="phpMyAdmin" alt="phpMyAdmin"/>
 </p>
 
